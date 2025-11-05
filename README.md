@@ -2,6 +2,10 @@
 
 This server provides blockchain transaction capabilities for the Algorand network along with general utility tools.
 
+<a href="https://glama.ai/mcp/servers/@Jake-loranger/algorand-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Jake-loranger/algorand-mcp-server/badge" alt="Algorand Server MCP server" />
+</a>
+
 ## Overview
 
 This MCP server provides the following tools to AI assistants:
